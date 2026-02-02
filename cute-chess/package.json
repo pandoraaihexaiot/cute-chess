@@ -1,0 +1,8 @@
+{
+  "name": "cute-chess",
+  "version": "1.0.0",
+  "description": "A cute beginner-friendly chess game with 3D style pieces and AI opponent",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
